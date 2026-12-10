@@ -424,11 +424,11 @@ menuitem[data-l10n-id$="-sync-now"]{
 menuitem[id^="context_toggleMute"]:not([soundplaying], [muted]),
 menuitem[id^="context_toggleMute"][soundplaying]:not([muted]),
 #context-media-mute{
-	background-image:url("chrome://global/skin/media/audio-muted.svg");
+	background-image:url("chrome://global/skin/media/audio-muted.svg"),url("chrome://browser/skin/tabbrowser/tab-audio-muted-small.svg");
 }
 menuitem[id^="context_toggleMute"][muted],
 #context-media-unmute{
-	background-image:url("chrome://global/skin/media/audio.svg");
+	background-image:url("chrome://global/skin/media/audio.svg"),url("chrome://browser/skin/tabbrowser/tab-audio-playing-small.svg");
 }
 menuitem[data-l10n-id^="pin-"],
 .customize-context-moveToPanel{
