@@ -500,11 +500,11 @@ menuitem[data-l10n-id*="-copy-"][data-l10n-id*="-link"]:not(.menuitem-iconic){
 	background-image:url("resource://devtools-shared-images/command-pick.svg");
 }
 #context-media-play{
-	background-image:url("chrome://global/skin/media/play-fill.svg");
+	background-image:url("chrome://global/skin/media/play-fill.svg"),url("resource://gre/contentaccessible/media/play-fill.svg");
 }
 #context-media-pause,
 #doNotDisturbMenuItem{
-	background-image:url("chrome://global/skin/media/pause-fill.svg");
+	background-image:url("chrome://global/skin/media/pause-fill.svg"),url("resource://gre/contentaccessible/media/pause-fill.svg");
 }
 #context-video-fullscreen{
 	background-image:url("chrome://browser/skin/fullscreen.svg");
