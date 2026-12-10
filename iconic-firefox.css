@@ -136,7 +136,7 @@ toolbarbutton.restoreallitem{
 	list-style-image:url("chrome://global/skin/icons/print.svg");
 }
 #appMenu-save-file-button2{
-	list-style-image:url("chrome://browser/skin/downloads/downloads.svg");
+	list-style-image:url("chrome://browser/skin/save.svg");
 }
 .subviewbutton[command="cmd_CustomizeToolbars"]{
 	list-style-image:url("chrome://browser/skin/customize.svg");
