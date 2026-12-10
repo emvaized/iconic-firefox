@@ -21,17 +21,21 @@ This snippet uses only built-in icons of Firefox, which I carefully selected usi
 
 Here are some examples: 
 
-| URL in the browser | Icon URL |
+| Icon URL | URL in the browser |
 |---|---|
-| resource:///chrome/browser/skin/classic/browser/ (/browser/omni.ja) | chrome://browser/skin/* |
-| resource://gre/chrome/toolkit/skin/classic/global/ (/omni.ja) (/browser/omni.ja) | chrome://global/skin/* |
-| resource://gre/chrome/toolkit/skin/classic/mozapps/  | chrome://mozapps/skin/* |
+chrome://browser/skin/* | resource:///chrome/browser/skin/classic/browser/ (/browser/omni.ja) | 
+chrome://global/skin/* | resource://gre/chrome/toolkit/skin/classic/global/ (/omni.ja) (/browser/omni.ja) | 
+chrome://mozapps/skin/* | resource://gre/chrome/toolkit/skin/classic/mozapps/  |
+
+---
 
 To make it easier to look for specific icons, you can also use this small bookmarklet I wrote. Just save it as a bookmark, run on any of these pages, and it will show previews for all icons right next to them: 
 
 ```
 javascript:document.querySelectorAll('.file').forEach((tile) => { const iconUrl = tile.href; if (!iconUrl.includes('.svg')) return; const image = tile.firstChild; image.src = iconUrl + '?size=16'; image.style.objectFit = 'contain'; })
 ```
+
+---
 
 If you don't like some of the icons I used, you can easily change to the custom ones. You can even use your own SVG markup like this: 
 ```
