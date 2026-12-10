@@ -19,12 +19,12 @@ If you need help setting up the userChrome file, refer to the [guide](https://ww
 ## Custom icons
 This snippet uses only built-in icons of Firefox, which I carefully selected using [this guide](https://support.mozilla.org/gl/questions/961818). 
 
-Here are some examples: 
+Here is an example: 
 
 | Icon URL | URL in the browser |
 |---|---|
-chrome://browser/skin/* | resource:///chrome/browser/skin/classic/browser/ (/browser/omni.ja) | 
-chrome://global/skin/* | resource://gre/chrome/toolkit/skin/classic/global/ (/omni.ja) (/browser/omni.ja) | 
+chrome://browser/skin/* | resource:///chrome/browser/skin/classic/browser/  | 
+chrome://global/skin/* | resource://gre/chrome/toolkit/skin/classic/global/ | 
 chrome://mozapps/skin/* | resource://gre/chrome/toolkit/skin/classic/mozapps/  |
 
 ---
