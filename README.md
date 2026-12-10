@@ -43,12 +43,18 @@ background-image:url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg"
 ```
 
 <details>
-<summary>Example of a custom icon for the "Send by email" context menu</summary>
+<summary>Example of a custom icons for the "Send by email" and "Copy link" actions</summary>
 
 ```
 menuitem[data-l10n-id$="-email"],
 menuitem[data-l10n-id$="-email-link"]{
 background-image:url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16"><path fill="context-fill" d="M2.94 2.1h10.12a2.44 2.44 0 0 1 2.43 2.3v7.26a2.44 2.44 0 0 1-2.3 2.43H2.95a2.44 2.44 0 0 1-2.43-2.3V4.55a2.44 2.44 0 0 1 2.3-2.43zh10.12zm11.43 4.03-6.1 3.22a.6.6 0 0 1-.46.03l-.07-.03-6.11-3.22v5.53a1.3 1.3 0 0 0 1.2 1.3l.11.01h10.12a1.3 1.3 0 0 0 1.3-1.2l.01-.1zm-1.31-2.9H2.94a1.3 1.3 0 0 0-1.3 1.2l-.01.11v.32L8 8.21l6.37-3.35v-.32a1.3 1.3 0 0 0-1.2-1.3z"/></svg>');
+}
+```
+
+```
+menuitem[data-l10n-id*="-copy-"][data-l10n-id*="-link"]:not(.menuitem-iconic){
+background-image:url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="context-fill"><path d="M2.7 9q.6.6 1.4.6T5.5 9l.3-.3-1-1-.3.3q-.4.5-.8 0L1.6 6a.6.6 0 0 1 0-1L5 1.7q.4-.4.8 0l2.1 2 .2.5-.2.4-.3.3 1 1 .3-.3Q10.2 4 9 2.7L7 .6a2 2 0 0 0-3 0L.7 4a2 2 0 0 0 0 2.8zm3-4.3-1 1 5.6 5.6 1-1zM10.5 16a2 2 0 0 1-1.4-.6L7 13.3a2 2 0 0 1 0-2.8l.3-.3 1 1-.3.3-.2.4q0 .3.2.4l2 2.1q.5.5 1 0l3.4-3.5q.5-.4 0-.8l-2-2.1a1 1 0 0 0-.9 0l-.3.3-1-1 .3-.3a2 2 0 0 1 2.8 0l2.1 2q1.2 1.5 0 3L12 15.3a2 2 0 0 1-1.4.6"/></svg>');
 }
 ```
 </details>
