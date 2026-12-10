@@ -41,3 +41,14 @@ If you don't like some of the icons I used, you can easily change to the custom 
 ```
 background-image:url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg">...</svg>');
 ```
+
+<details>
+<summary>Example of a custom icon for the "Send by email" context menu</summary>
+
+```
+menuitem[data-l10n-id$="-email"],
+menuitem[data-l10n-id$="-email-link"]{
+background-image:url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16"><path fill="context-fill" d="M2.94 2.1h10.12a2.44 2.44 0 0 1 2.43 2.3v7.26a2.44 2.44 0 0 1-2.3 2.43H2.95a2.44 2.44 0 0 1-2.43-2.3V4.55a2.44 2.44 0 0 1 2.3-2.43zh10.12zm11.43 4.03-6.1 3.22a.6.6 0 0 1-.46.03l-.07-.03-6.11-3.22v5.53a1.3 1.3 0 0 0 1.2 1.3l.11.01h10.12a1.3 1.3 0 0 0 1.3-1.2l.01-.1zm-1.31-2.9H2.94a1.3 1.3 0 0 0-1.3 1.2l-.01.11v.32L8 8.21l6.37-3.35v-.32a1.3 1.3 0 0 0-1.2-1.3z"/></svg>');
+}
+```
+</details>
