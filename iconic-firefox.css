@@ -503,7 +503,9 @@ menuitem[data-l10n-id*="-copy-"][data-l10n-id*="-link"]:not(.menuitem-iconic){
 #context-inspect{
 	background-image:url("resource://devtools-shared-images/command-pick.svg");
 }
-#context-media-play{
+#context-media-play,
+#context_playTab,
+#context_playSelectedTabs{
 	background-image:url("chrome://global/skin/media/play-fill.svg"),url("resource://content-accessible/media/play-fill.svg");
 }
 #context-media-pause,
