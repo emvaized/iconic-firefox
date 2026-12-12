@@ -104,10 +104,13 @@ menupopup[needsgutter] {
 	list-style-image:url("chrome://browser/skin/bookmark-hollow.svg");
 }
 #panelMenu_searchBookmarks,
-#appMenu-find-button2,
 #appMenuSearchHistory,
 #allTabsMenu-searchTabs{
 	list-style-image:url("chrome://global/skin/icons/search-glass.svg");
+}
+#appMenu-find-button2{
+	/* list-style-image:url("chrome://global/skin/icons/search-glass.svg"); */
+	list-style-image:url("chrome://global/skin/icons/find-in-page-24.svg");
 }
 #panelMenu_viewBookmarksToolbar{
 	list-style-image:url("chrome://browser/skin/bookmark-star-on-tray.svg");
@@ -563,7 +566,8 @@ menuitem[data-l10n-id="text-action-select-all"]{
 	background-image:url("chrome://browser/skin/canvas.svg");
 }
 #appMenu-zoom-controls{
-	background-image:url("chrome://global/skin/media/fullscreenEnterButton.svg");
+	/* background-image:url("chrome://global/skin/media/fullscreenEnterButton.svg"),url("resource://content-accessible/media/fullscreenEnterButton.svg"); */
+	background-image:url("chrome://global/skin/icons/search-glass.svg");
 	margin-inline-start:4px !important;
 }
 menu#frame{
