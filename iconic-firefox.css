@@ -485,7 +485,7 @@ menuitem[data-l10n-id$="-screenshot"]{
 	background-image:url("chrome://browser/skin/screenshot.svg");
 }
 menuitem[data-l10n-id*="-copy-"][data-l10n-id*="-link"]:not(.menuitem-iconic){
-	background-image:url("chrome://global/skin/icons/link.svg");
+	background-image:url("chrome://browser/content/sharing/copy-link.svg"),url("chrome://global/skin/icons/link.svg");
 }
 #context-searchselect[label*="Google"]{
 	background-image:url("chrome://activity-stream/content/data/content/tippytop/favicons/google-com.ico");
