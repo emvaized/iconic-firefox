@@ -132,7 +132,8 @@ toolbarbutton.restoreallitem{
 #appMenu-passwords-button{
 	list-style-image:url("chrome://browser/skin/login.svg");
 }
-#appMenu-extensions-themes-button{
+#appMenu-extensions-themes-button,
+#appMenu-unified-extensions-button{
 	list-style-image:url("chrome://mozapps/skin/extensions/extension.svg");
 }
 #appMenu-print-button2{
