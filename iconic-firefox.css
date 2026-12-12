@@ -24,6 +24,7 @@ menupopup:not(.in-menulist, [aria-label])>menuitem:not(.menuitem-iconic, [type="
 toolbarbutton[data-l10n-id*="-manage-"],
 menuitem[data-l10n-id*="-manage-"],
 #downloadsHistory,
+#appMenu-new-ai-window-button,
 #appMenu-zoom-controls{
 	padding-inline-start:calc(1em + 24px) !important;
 	background-position:left 1em center;
