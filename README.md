@@ -32,7 +32,7 @@ chrome://mozapps/skin/* | resource://gre/chrome/toolkit/skin/classic/mozapps/  |
 To make it easier to look for specific icons, you can also use this small bookmarklet I wrote. Just save it as a bookmark, run on any of these pages, and it will show previews for all icons right next to them: 
 
 ```
-javascript:document.querySelectorAll('.file').forEach((tile) => { const iconUrl = tile.href; if (!iconUrl.includes('.svg')) return; const image = tile.firstChild; image.src = iconUrl + '?size=16'; image.style.objectFit = 'contain'; })
+javascript:document.querySelectorAll('.file').forEach((tile) => { const iconUrl = tile.href; if (!iconUrl.includes('.svg') && !iconUrl.includes('.png')) return; const image = tile.firstChild; image.src = iconUrl + '?size=16'; image.style.objectFit = 'contain'; })
 ```
 
 ---
