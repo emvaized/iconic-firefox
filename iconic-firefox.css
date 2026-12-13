@@ -615,7 +615,7 @@ menu#frame{
 }
 */
 #spell-dictionaries{
-	background-image:url("chrome://devtools/skin/images/globe.svg");
+	background-image:url("chrome://global/skin/icons/defaultFavicon.svg");
 }
 #spell-add-dictionaries,
 #context_moveTabToGroupNewGroup,
