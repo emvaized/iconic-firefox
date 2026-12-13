@@ -258,7 +258,7 @@ menuitem[data-l10n-id$="-private-window"]{
 }
 menuitem[data-l10n-id$="-email"],
 menuitem[data-l10n-id$="-email-link"]{
-	background-image:url("chrome://browser/content/sharing/mail.svg"),url("chrome://browser/skin/mail.svg");
+	background-image:url("chrome://browser/skin/mail.svg");
 }
 menuitem[data-l10n-id*="-print"]{
 	background-image:url("chrome://global/skin/icons/print.svg");
@@ -485,7 +485,7 @@ menuitem[data-l10n-id$="-screenshot"]{
 	background-image:url("chrome://browser/skin/screenshot.svg");
 }
 menuitem[data-l10n-id*="-copy-"][data-l10n-id*="-link"]:not(.menuitem-iconic){
-	background-image:url("chrome://browser/content/sharing/copy-link.svg"),url("chrome://global/skin/icons/link.svg");
+	background-image:url("chrome://global/skin/icons/link.svg");
 }
 #context-searchselect[label*="Google"]{
 	background-image:url("chrome://activity-stream/content/data/content/tippytop/favicons/google-com.ico");
@@ -742,4 +742,21 @@ menuitem[type="radio"]:before{
 	border: 1px solid color-mix(in srgb, var(--uc-popup-menu-icon-color) 50%, transparent);
 	left: 10px; top: 6px;
 	border-radius: 3px;
+}
+
+/* Newer icons introduced in FF 162.x */
+/* Remove or comment these out if you're running older Firefox like ESR 153 */
+/* --- */
+#context_reopenInContainer,
+#context-openlinkinusercontext-menu,
+#menu_newUserContext,
+[data-l10n-id="places-open-in-container-tab"]{
+	background-image:url("chrome://browser/skin/grid-sparkle.svg");
+}
+menuitem[data-l10n-id*="-copy-"][data-l10n-id*="-link"]:not(.menuitem-iconic){
+	background-image:url("chrome://browser/content/sharing/copy-link.svg");
+}
+menuitem[data-l10n-id$="-email"],
+menuitem[data-l10n-id$="-email-link"]{
+	background-image:url("chrome://browser/content/sharing/mail.svg");
 }
