@@ -724,6 +724,9 @@ menu.share-tab-url-item{
 #context_reverseSplitView{
 	background-image:url("chrome://global/skin/icons/swap-horizontal-20.svg");
 }
+.share-windows-item{
+	background-image:url("chrome://global/skin/icons/more.svg");
+}
 
 /* Checkbox items styles */
 /* --- */
