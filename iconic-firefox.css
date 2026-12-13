@@ -33,6 +33,9 @@ menuitem[data-l10n-id*="-manage-"],
 	-moz-context-properties:fill, fill-opacity;
 	fill:var(--uc-popup-menu-icon-color) !important;
 }
+menupopup > menu::after{
+	fill: var(--uc-popup-menu-icon-color) !important;
+}
 #fxa-manage-account-button>vbox>label{
 	margin-inline-start:24px !important;
 }
