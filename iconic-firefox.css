@@ -260,7 +260,7 @@ menuitem[data-l10n-id$="-private-window"]{
 }
 menuitem[data-l10n-id$="-email"],
 menuitem[data-l10n-id$="-email-link"]{
-	background-image:url("chrome://browser/skin/mail.svg");
+	background-image:url("chrome://browser/content/sharing/mail.svg"),url("chrome://browser/skin/mail.svg");
 }
 menuitem[data-l10n-id*="-print"]{
 	background-image:url("chrome://global/skin/icons/print.svg");
