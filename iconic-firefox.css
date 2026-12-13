@@ -621,7 +621,8 @@ menu#frame{
 #context_moveTabToGroupNewGroup,
 [data-l10n-id="places-add-bookmark"],
 [data-l10n-id="user-context-add-container"],
-[data-l10n-id="user-context-add-container2"]{
+[data-l10n-id="user-context-add-container2"],
+#spell-add-to-dictionary{
 	background-image:url("chrome://global/skin/icons/plus.svg");
 }
 toolbarbutton[data-l10n-id*="-manage-"],
