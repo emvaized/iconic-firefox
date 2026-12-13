@@ -614,7 +614,8 @@ menu#frame{
 	fill: var(--uc-popup-menu-icon-color) !important;
 }
 */
-#spell-dictionaries{
+#spell-dictionaries,
+.downloadOpenReferrerMenuItem{
 	background-image:url("chrome://global/skin/icons/defaultFavicon.svg");
 }
 #spell-add-dictionaries,
@@ -632,9 +633,6 @@ menuitem[data-l10n-id*="-manage-"],
 }
 #downloadsHistory{
 	background-image:url("chrome://browser/skin/downloads/downloads.svg");
-}
-.downloadOpenReferrerMenuItem{
-	background-image:url("chrome://global/skin/icons/defaultFavicon.svg")
 }
 #protections-popup-settings-button{
 	list-style-image:url("chrome://global/skin/icons/settings.svg");
