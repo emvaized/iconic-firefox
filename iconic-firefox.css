@@ -134,7 +134,8 @@ toolbarbutton.restoreallitem{
 	list-style-image:url("chrome://browser/skin/login.svg");
 }
 #appMenu-extensions-themes-button,
-#appMenu-unified-extensions-button{
+#appMenu-unified-extensions-button,
+.subviewbutton[data-l10n-id="appmenu-developer-tools-extensions"]{
 	list-style-image:url("chrome://mozapps/skin/extensions/extension.svg");
 }
 #appMenu-print-button2{
@@ -173,9 +174,6 @@ toolbarbutton.restoreallitem{
 }
 .subviewbutton[key="key_responsiveDesignMode"]+.subviewbutton{
 	list-style-image:url("chrome://devtools/skin/images/command-eyedropper.svg");
-}
-.subviewbutton[data-l10n-id="appmenu-developer-tools-extensions"]{
-	list-style-image:url("chrome://activity-stream/content/data/content/assets/glyph-webextension-16.svg");
 }
 #appMenu-help-button2,
 #appMenu_menu_openHelp
