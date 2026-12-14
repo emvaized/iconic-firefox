@@ -86,7 +86,8 @@ menupopup[needsgutter] {
 .subviewbutton[data-l10n-id$="-settings"]:not([data-l10n-id*="-manage-"]){
 	list-style-image:url("chrome://global/skin/icons/settings.svg");
 }
-.subviewbutton[data-l10n-id="fxa-menu-connect-another-device"]{
+.subviewbutton[data-l10n-id="fxa-menu-connect-another-device"],
+#profiles-create-profile-button{
 	list-style-image:url("chrome://global/skin/icons/plus.svg");
 }
 #appMenu-new-tab-button2{
@@ -225,6 +226,12 @@ toolbarbutton.restoreallitem{
 }
 #appMenu-tab-groups-button{
 	list-style:url("chrome://browser/skin/tabbrowser/tab-groups.svg");
+}
+#profiles-edit-this-profile-button{
+	list-style-image:url("chrome://global/skin/icons/edit.svg");
+}
+#profiles-copy-profile-button{
+	list-style-image:url("chrome://global/skin/icons/edit-copy.svg");
 }
 #BMB_bookmarksPopup menuitem:not(.menuitem-iconic),
 #PlacesToolbar .openintabs-menuitem{
