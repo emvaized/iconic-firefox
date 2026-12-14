@@ -12,6 +12,7 @@ For better compatibility with dark mode, also enable `svg.context-properties.con
 }
 .subviewbutton:not(.subviewbutton-iconic, [checked="true"], [targetURI])>.toolbarbutton-icon,
 .subviewbutton:not(.subviewbutton-iconic, [checked="true"], [targetURI])>.protections-popup-footer-icon,
+toolbarbutton[data-l10n-id*="-manage-"],
 menuitem[data-l10n-id="text-action-redo"]:before{
 	width:16px;
 	height:16px;
@@ -21,7 +22,6 @@ menuitem[data-l10n-id="text-action-redo"]:before{
 }
 menupopup:not(.in-menulist)>menu:not(.menu-iconic),
 menupopup:not(.in-menulist, [aria-label])>menuitem:not(.menuitem-iconic, [type="radio"], [type="checkbox"]),
-toolbarbutton[data-l10n-id*="-manage-"],
 menuitem[data-l10n-id*="-manage-"],
 #downloadsHistory,
 #appMenu-new-ai-window-button,
@@ -631,10 +631,12 @@ menu#frame{
 #spell-add-to-dictionary{
 	background-image:url("chrome://global/skin/icons/plus.svg");
 }
-toolbarbutton[data-l10n-id*="-manage-"],
 menuitem[data-l10n-id*="-manage-"],
 #manage-saved-logins{
 	background-image:url("chrome://browser/skin/menu.svg");
+}
+toolbarbutton[data-l10n-id*="-manage-"]{
+	list-style-image:url("chrome://browser/skin/menu.svg");
 }
 #downloadsHistory{
 	background-image:url("chrome://browser/skin/downloads/downloads.svg");
