@@ -734,6 +734,12 @@ menu.share-tab-url-item{
 .share-windows-item{
 	background-image:url("chrome://global/skin/icons/more.svg");
 }
+#context-pdfjs-comment-selection{
+	background-image: url("chrome://global/skin/icons/comment-24.svg");
+}
+#context-pdfjs-highlight-selection{
+	background-image: url("chrome://global/skin/icons/highlighter-24.svg");
+}
 
 /* Checkbox items styles */
 /* --- */
